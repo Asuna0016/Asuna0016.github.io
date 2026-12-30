@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title desc">
+  <title id="title">个人头像占位图</title>
+  <desc id="desc">由青绿色背景、抽象人物和几何图形组成的头像占位插画</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8ebe7"/>
+      <stop offset="1" stop-color="#b9dcd5"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#126d61"/>
+      <stop offset="1" stop-color="#0d5048"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <circle cx="535" cy="116" r="88" fill="#f2c866"/>
+  <circle cx="535" cy="116" r="48" fill="none" stroke="#fffdf8" stroke-width="12" opacity=".7"/>
+  <path d="M15 630C127 542 204 593 282 645C369 703 426 639 507 617C566 601 610 614 640 641V800H0V677Z" fill="#fffdf8" opacity=".35"/>
+  <ellipse cx="320" cy="736" rx="210" ry="42" fill="#0d5048" opacity=".14"/>
+  <path d="M172 800C181 651 221 559 320 559C419 559 459 651 468 800Z" fill="url(#shirt)"/>
+  <path d="M267 557L320 638L373 557" fill="#fffdf8" opacity=".92"/>
+  <path d="M260 390V456C260 493 286 523 320 523C354 523 380 493 380 456V390Z" fill="#eeb38e"/>
+  <ellipse cx="320" cy="290" rx="110" ry="132" fill="#f3bf9d"/>
+  <path d="M208 288C208 198 247 145 320 145C397 145 432 204 432 289C410 248 380 226 334 222C287 247 242 258 208 288Z" fill="#172a31"/>
+  <path d="M213 283C221 318 221 352 213 393C181 365 173 316 185 268Z" fill="#172a31"/>
+  <path d="M428 283C419 321 420 356 428 393C458 365 467 316 455 268Z" fill="#172a31"/>
+  <circle cx="281" cy="310" r="8" fill="#172a31"/>
+  <circle cx="359" cy="310" r="8" fill="#172a31"/>
+  <path d="M299 369C312 381 328 381 341 369" fill="none" stroke="#9b4f3d" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="245" cy="347" r="14" fill="#ed7c59" opacity=".27"/>
+  <circle cx="395" cy="347" r="14" fill="#ed7c59" opacity=".27"/>
+  <path d="M100 170L128 160M106 192L132 202" stroke="#126d61" stroke-width="9" stroke-linecap="round" opacity=".5"/>
+</svg>
