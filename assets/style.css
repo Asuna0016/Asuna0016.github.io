@@ -1377,6 +1377,27 @@ a {
   content: "2026";
 }
 
+/* 首页专用浅色背景：雾青、浅冰蓝与冷白，不影响其他页面。 */
+body.home-page {
+  background:
+    radial-gradient(circle at 8% 5%, rgba(111, 184, 181, 0.22), transparent 25rem),
+    radial-gradient(circle at 96% 24%, rgba(146, 184, 216, 0.24), transparent 29rem),
+    linear-gradient(180deg, #f8fbfb 0%, #edf5f6 100%);
+}
+
+body.home-page .site-header {
+  background: rgba(246, 250, 250, 0.9);
+}
+
+body.home-page .eyebrow,
+body.home-page .button-secondary {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+body.home-page .focus-card {
+  background: rgba(255, 255, 255, 0.86);
+}
+
 @keyframes rise-in {
   from {
     opacity: 0;
